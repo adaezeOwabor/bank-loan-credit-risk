@@ -9,7 +9,7 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-3--page%20dashboard-F2C811?logo=powerbi&logoColor=black)
 ![ROC-AUC](https://img.shields.io/badge/ROC--AUC-0.6947-6B46C1)
 
-[📊 Dashboard](#6-power-bi-dashboard) · [🔍 SQL Audit](sql/01_data_quality_audit.sql) · [🧱 Underwriting View](sql/02_underwriting_views.sql) · [🐍 Risk Model](src/03_default_model.py) · [📁 Power BI File](dashboard/bank_loan_credit_risk.pbix)
+[📊 Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmE1MTFiZWQtYmE1MC00MjA4LWE3NWItMGU4YmM3NzcyMjBlIiwidCI6ImVjMWMwMmY5LTg1NDQtNDE0NS05Yjk5LWViM2NmNDNjM2M1YiJ9) · [🔍 SQL Audit](sql/01_data_quality_audit.sql) · [🧱 Underwriting View](sql/02_underwriting_views.sql) · [🐍 Risk Model](src/03_default_model.py) · [📁 Power BI File](dashboard/bank_loan_credit_risk.pbix)
 
 ![Dashboard summary](dashboard/summary.png)
 
